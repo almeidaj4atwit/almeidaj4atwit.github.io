@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaivon Almeida — Cybersecurity &amp; IT Support</title>
+<style>
+  :root{
+    --ink:#161b22;
+    --ink-soft:#3d4552;
+    --paper:#fafaf8;
+    --panel:#ffffff;
+    --line:#e3e2dd;
+    --accent:#1f4d3a;
+    --accent-soft:#e8efe9;
+    --mono: 'IBM Plex Mono','SFMono-Regular',Consolas,monospace;
+    --sans: 'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+  }
+  a{color:var(--accent);}
+  .wrap{max-width:860px;margin:0 auto;padding:0 28px;}
+
+  header.site{
+    border-bottom:1px solid var(--line);
+    background:var(--panel);
+    position:sticky;top:0;z-index:10;
+  }
+  nav.site{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:16px 0;
+  }
+  nav.site .brand{font-weight:600;letter-spacing:.02em;}
+  nav.site ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;font-size:14px;}
+  nav.site a{text-decoration:none;color:var(--ink-soft);}
+  nav.site a:hover{color:var(--accent);}
+
+  .hero{padding:64px 0 48px;}
+  .hero .kicker{
+    font-family:var(--mono);font-size:13px;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--accent);margin:0 0 12px;
+  }
+  .hero h1{font-size:40px;line-height:1.15;margin:0 0 14px;letter-spacing:-0.01em;}
+  .hero p.lede{font-size:18px;color:var(--ink-soft);max-width:620px;margin:0 0 26px;}
+  .hero .meta{font-size:14px;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:28px;}
+  .hero .meta span{white-space:nowrap;}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;padding:10px 20px;border-radius:3px;
+    text-decoration:none;font-size:14px;font-weight:600;
+    border:1px solid var(--accent);
+  }
+  .btn.primary{background:var(--accent);color:#fff;}
+  .btn.primary:hover{background:#163c2c;}
+  .btn.ghost{color:var(--accent);background:transparent;}
+  .btn.ghost:hover{background:var(--accent-soft);}
+
+  section{padding:44px 0;border-top:1px solid var(--line);}
+  section h2{
+    font-family:var(--mono);font-size:13px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--ink-soft);margin:0 0 24px;
+  }
+
+  .summary p{font-size:16px;max-width:680px;}
+
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+  .skill-card h3{font-size:14px;margin:0 0 8px;color:var(--accent);}
+  .skill-card p{margin:0;font-size:14px;color:var(--ink-soft);}
+
+  .project{
+    border:1px solid var(--line);border-radius:6px;padding:22px 24px;
+    margin-bottom:16px;background:var(--panel);
+  }
+  .project h3{margin:0 0 6px;font-size:17px;}
+  .project h3 a{color:var(--ink);text-decoration:none;}
+  .project h3 a:hover{color:var(--accent);text-decoration:underline;}
+  .project p{margin:0;color:var(--ink-soft);font-size:14.5px;}
+  .project .tags{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;}
+  .tag{
+    font-family:var(--mono);font-size:11px;background:var(--accent-soft);
+    color:var(--accent);padding:3px 8px;border-radius:3px;
+  }
+
+  .timeline-item{margin-bottom:22px;}
+  .timeline-item .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;}
+  .timeline-item h3{margin:0;font-size:16px;}
+  .timeline-item .org{color:var(--accent);font-weight:600;}
+  .timeline-item .when{font-family:var(--mono);font-size:12.5px;color:var(--ink-soft);white-space:nowrap;}
+  .timeline-item ul{margin:8px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-soft);}
+  .timeline-item li{margin-bottom:4px;}
+
+  .cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;}
+  .cert{border:1px solid var(--line);border-radius:5px;padding:12px 14px;font-size:14px;background:var(--panel);}
+  .cert .status{font-family:var(--mono);font-size:11px;color:var(--accent);display:block;margin-top:3px;}
+
+  footer{padding:40px 0 64px;}
+  footer .contact-row{display:flex;flex-wrap:wrap;gap:22px;font-size:14.5px;}
+  footer .fine{margin-top:30px;font-size:12.5px;color:var(--ink-soft);}
+
+  @media (max-width:600px){
+    .hero h1{font-size:30px;}
+    nav.site ul{gap:14px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="site">
+      <div class="brand">Jaivon Almeida</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero wrap" style="border-top:none;">
+  <p class="kicker">Cybersecurity Student &middot; IT Support &amp; Networking</p>
+  <h1>Jaivon Almeida</h1>
+  <p class="lede">
+    Cybersecurity student at Wentworth Institute of Technology, seeking an IT Help Desk
+    or IT Support co-op from January 12 to April 20, 2027. I build and break things in
+    home labs &mdash; Active Directory, firewalls, SIEM &mdash; to understand how systems
+    actually work, then document it clearly enough for someone else to follow.
+  </p>
+  <div class="meta">
+    <span>Boston, MA / New Bedford, MA</span>
+    <span>almeidaj4@wit.edu</span>
+    <span>(774) 395-0477</span>
+  </div>
+  <div class="cta-row">
+    <a class="btn primary" href="resume.pdf" target="_blank">Download Resume</a>
+    <a class="btn ghost" href="https://github.com/almeidaj4atwit" target="_blank">GitHub</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/jaivon-almeida-8b4268353/" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+<section id="about" class="wrap">
+  <h2>Summary</h2>
+  <div class="summary">
+    <p>
+      I hold Cisco CCST certifications in Networking and Cybersecurity and have built a
+      home lab with Windows Server Active Directory, Group Policy, DNS/DHCP, and an
+      OPNsense firewall segmenting 4 VLANs. I also wrote a PowerShell script that cut
+      new-user onboarding from about 15 minutes down to under 1.
+    </p>
+    <p>
+      As a Dell Tech Crew student technician, I restored about 40 devices for 25+
+      clients, logged every case in a ticketing system, and explained fixes in plain
+      language to non-technical clients. Six-plus years at Dunkin&rsquo; taught me to
+      stay calm and fix problems on the spot. Open to on-site, hybrid, or remote roles
+      in the Boston area.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="wrap">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>IT Support</h3>
+      <p>Help desk, hardware/software troubleshooting, RDP, ticketing systems</p>
+    </div>
+    <div class="skill-card">
+      <h3>Microsoft</h3>
+      <p>365, Active Directory, Group Policy, Windows Server, PowerShell, Windows 10/11</p>
+    </div>
+    <div class="skill-card">
+      <h3>Networking</h3>
+      <p>TCP/IP, DNS, DHCP, VLANs, Cisco IOS CLI, Packet Tracer, Wireshark</p>
+    </div>
+    <div class="skill-card">
+      <h3>Security</h3>
+      <p>OPNsense firewall configuration, endpoint/network security, incident handling</p>
+    </div>
+    <div class="skill-card">
+      <h3>Virtualization</h3>
+      <p>VirtualBox, VMware</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="wrap">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3><a href="https://github.com/almeidaj4atwit/windows-server-ad-firewall-home-lab" target="_blank">Windows Server AD + Firewall Home Lab</a></h3>
+    <p>A small enterprise network from scratch: Active Directory with 20 users and 5 security groups across departments, Group Policy automated via PowerShell, DHCP/DNS, and 4 VLANs segmented and filtered by an OPNsense firewall.</p>
+    <div class="tags"><span class="tag">Active Directory</span><span class="tag">Group Policy</span><span class="tag">OPNsense</span><span class="tag">VLANs</span></div>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/almeidaj4atwit/ad-user-onboarding-automation" target="_blank">AD User Onboarding Automation</a></h3>
+    <p>A PowerShell script that replaces a manual new-hire checklist in Active Directory &mdash; account creation, OU placement, security group membership, and a home folder with correct NTFS permissions &mdash; with one repeatable run.</p>
+    <div class="tags"><span class="tag">PowerShell</span><span class="tag">Active Directory</span><span class="tag">Automation</span></div>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/almeidaj4atwit/comp-3500-network-security-lab-portfolio" target="_blank">Network Security Lab Portfolio</a></h3>
+    <p>Nine hands-on OPNsense labs &mdash; firewall rules, VLAN segmentation, NGFW/application control, Suricata IDS/IPS with custom signatures, DNS/port forwarding, ARP/DNS poisoning, and a two-site VPN foundation.</p>
+    <div class="tags"><span class="tag">OPNsense</span><span class="tag">Suricata</span><span class="tag">IDS/IPS</span></div>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/almeidaj4atwit/login-detection-home-lab" target="_blank">Login Detection Home Lab</a></h3>
+    <p>A Windows + Wazuh SIEM home lab: enabling logon auditing, generating failed/successful login attempts, reading the resulting Windows Security events, and watching that activity surface as alerts in Wazuh.</p>
+    <div class="tags"><span class="tag">Wazuh</span><span class="tag">SIEM</span><span class="tag">Windows Security</span></div>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/almeidaj4atwit/comp3400-operating-systems-portfolio" target="_blank">Operating Systems Portfolio</a></h3>
+    <p>Seventeen C projects covering the core of an operating system: process creation, threads and synchronization, IPC, memory allocation, paging, file systems, and multithreaded image processing &mdash; 290+ passing unit tests.</p>
+    <div class="tags"><span class="tag">C</span><span class="tag">Systems Programming</span><span class="tag">Unit Testing</span></div>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <h2>Experience</h2>
+
+  <div class="timeline-item">
+    <div class="row">
+      <h3><span class="org">Dell Technologies</span> &mdash; Dell Tech Crew Student Technician (Unpaid)</h3>
+      <span class="when">Feb 2022 &ndash; Aug 2024</span>
+    </div>
+    <ul>
+      <li>Restored about 40 devices to working order for 25+ clients by reinstalling operating systems, removing malware, fixing Wi-Fi connectivity, and repairing hardware faults</li>
+      <li>Logged every case in the ticketing system from intake to closure, creating a documented history for follow-up</li>
+      <li>Explained what went wrong and how it was fixed in plain language to non-technical clients</li>
+    </ul>
+  </div>
+
+  <div class="timeline-item">
+    <div class="row">
+      <h3><span class="org">Dunkin&rsquo;</span> &mdash; Restaurant Crew Member</h3>
+      <span class="when">Feb 2020 &ndash; Present</span>
+    </div>
+    <ul>
+      <li>Resolved order issues and complaints in real time while serving 150+ customers per shift at peak</li>
+      <li>Trained a dozen new employees and handled opening, closing, and cash responsibilities</li>
+    </ul>
+  </div>
+
+  <div class="timeline-item">
+    <div class="row">
+      <h3><span class="org">Business Professionals of America</span> &mdash; Treasurer</h3>
+      <span class="when">2021 &ndash; 2024</span>
+    </div>
+    <ul>
+      <li>BPA National Network Design Competition &mdash; 5th Place (2022), 10th Place (2021)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education" class="wrap">
+  <h2>Education</h2>
+  <div class="timeline-item">
+    <div class="row">
+      <h3><span class="org">Wentworth Institute of Technology</span></h3>
+      <span class="when">Aug 2024 &ndash; May 2028</span>
+    </div>
+    <p style="margin:4px 0 0;color:var(--ink-soft);font-size:14.5px;">Bachelor of Science, Cybersecurity</p>
+  </div>
+  <div class="timeline-item">
+    <div class="row">
+      <h3><span class="org">Greater New Bedford Regional Vocational Technical High School</span></h3>
+      <span class="when">Feb 2020 &ndash; Mar 2024</span>
+    </div>
+    <p style="margin:4px 0 0;color:var(--ink-soft);font-size:14.5px;">Internetworking and Data Services, Internetworking Program</p>
+  </div>
+</section>
+
+<section id="certifications" class="wrap">
+  <h2>Certifications</h2>
+  <div class="cert-grid">
+    <div class="cert">Cisco CCST &mdash; Networking <span class="status">Earned 2024</span></div>
+    <div class="cert">Cisco CCST &mdash; Cybersecurity <span class="status">Earned 2024</span></div>
+    <div class="cert">Certiport IT Specialist &mdash; Cybersecurity <span class="status">Earned 2024</span></div>
+    <div class="cert">Certiport IT Specialist &mdash; Networking <span class="status">Earned 2024</span></div>
+    <div class="cert">Network Security Support Technician <span class="status">Earned 2024</span></div>
+    <div class="cert">CompTIA A+ <span class="status">Scheduled Feb 2027</span></div>
+    <div class="cert">Cisco CCNA <span class="status">Scheduled Apr 2027</span></div>
+  </div>
+</section>
+
+<footer id="contact" class="wrap">
+  <h2>Contact</h2>
+  <div class="contact-row">
+    <span>almeidaj4@wit.edu</span>
+    <span>(774) 395-0477</span>
+    <span><a href="https://github.com/almeidaj4atwit" target="_blank">github.com/almeidaj4atwit</a></span>
+    <span><a href="https://www.linkedin.com/in/jaivon-almeida-8b4268353/" target="_blank">LinkedIn</a></span>
+  </div>
+  <p class="fine">Jaivon Almeida &middot; Boston / New Bedford, Massachusetts</p>
+</footer>
+
+</body>
+</html>
